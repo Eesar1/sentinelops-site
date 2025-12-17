@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SentinelOps | Cloud Reliability Platform</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="gradient-bg shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-dark container py-3">
+      <a class="navbar-brand fw-bold" href="#hero">SentinelOps</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#usecases">Use Cases</a></li>
+          <li class="nav-item"><a class="nav-link" href="#workflow">Workflow</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cta">Contact</a></li>
+        </ul>
+        <a class="btn btn-light ms-lg-3 mt-3 mt-lg-0" href="SentinelOps_Project_Report.docx" download>Download Report</a>
+      </div>
+    </nav>
+
+    <section class="container py-5" id="hero">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="badge text-bg-light text-dark mb-3">Cloud Reliability &amp; Observability Platform</div>
+          <h1 class="display-5 fw-bold text-white">Keep services online. Move faster with confidence.</h1>
+          <p class="lead text-white-50 mb-4">SentinelOps unifies observability, incident response, SLO governance, and automated remediation for fast-moving engineering teams.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-dark btn-lg" href="#services">Explore platform</a>
+            <a class="btn btn-outline-light btn-lg" href="#cta">Talk to us</a>
+          </div>
+          <div class="row g-3 mt-4">
+            <div class="col-6 col-md-4">
+              <div class="stat-pill">
+                <p class="label">Downtime</p>
+                <p class="value">-42%</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="stat-pill">
+                <p class="label">MTTR</p>
+                <p class="value">-37%</p>
+              </div>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="stat-pill">
+                <p class="label">Alert noise</p>
+                <p class="value">-55%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-card p-4 rounded-4 glass text-white">
+            <h6 class="text-uppercase text-white-50 mb-3">Operations snapshot</h6>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle bg-light text-dark">1</div>
+              <div>
+                <h6 class="mb-1 text-white">Observe</h6>
+                <p class="mb-0 text-white-50">Unified telemetry (logs/metrics/traces), golden signals, service maps.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="icon-circle bg-light text-dark">2</div>
+              <div>
+                <h6 class="mb-1 text-white">Guard</h6>
+                <p class="mb-0 text-white-50">SLOs, error budgets, release gates, change risk scoring.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-circle bg-light text-dark">3</div>
+              <div>
+                <h6 class="mb-1 text-white">Respond</h6>
+                <p class="mb-0 text-white-50">On-call routing, runbooks, auto-remediation, post-incident learning.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="container py-5" id="about">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="section-title">Why SentinelOps</h2>
+          <p class="text-muted">SaaS teams juggle fragmented monitoring tools, noisy alerts, and slow incident response. SentinelOps delivers one platform to observe, guard, and respond—without slowing releases.</p>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="stat-card p-3 rounded-4">
+                <p class="text-uppercase small text-muted mb-1">Pain Points</p>
+                <h6 class="mb-0">Noisy alerts, blind spots, long MTTR, risky deploys, weak post-incident learning.</h6>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="stat-card p-3 rounded-4">
+                <p class="text-uppercase small text-muted mb-1">Solution</p>
+                <h6 class="mb-0">Unified telemetry, SLO governance, change risk scoring, automated runbooks, on-call precision.</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 rounded-4 bg-light shadow-sm">
+            <h6 class="text-uppercase text-muted">Quick facts</h6>
+            <ul class="list-unstyled mt-3 timeline">
+              <li><span class="dot"></span><strong>Audience</strong>: SRE, platform engineering, DevOps, incident commanders.</li>
+              <li><span class="dot"></span><strong>Deployment</strong>: cloud-first with private gateways for restricted networks.</li>
+              <li><span class="dot"></span><strong>Controls</strong>: RBAC, audit logs, encryption, least-privilege service accounts.</li>
+              <li><span class="dot"></span><strong>KPIs</strong>: availability, MTTR, change fail rate, alert fatigue, error budgets.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light" id="services">
+      <div class="container">
+        <div class="d-flex align-items-center mb-4">
+          <h2 class="section-title mb-0">Platform services</h2>
+          <span class="badge bg-dark ms-3">Built for high-velocity teams</span>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body">
+                <h5>Observability</h5>
+                <p class="text-muted small mb-2">Metrics, logs, traces, and service maps with golden signals and anomaly hints.</p>
+                <span class="tag">OpenTelemetry</span> <span class="tag">Dashboards</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body">
+                <h5>SLO &amp; Governance</h5>
+                <p class="text-muted small mb-2">Error budgets, release gates, change risk scoring, policy-as-code.</p>
+                <span class="tag">SLOs</span> <span class="tag">Change Risk</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body">
+                <h5>Incident Response</h5>
+                <p class="text-muted small mb-2">On-call rotations, routing, runbooks, chatops bridges, post-incident reviews.</p>
+                <span class="tag">On-call</span> <span class="tag">Runbooks</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body">
+                <h5>Automation</h5>
+                <p class="text-muted small mb-2">Auto-remediation playbooks, safe rollbacks, config drift detection.</p>
+                <span class="tag">Playbooks</span> <span class="tag">Rollbacks</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body">
+                <h5>Reliability Analytics</h5>
+                <p class="text-muted small mb-2">Trend analysis for MTTR, change fail rates, alert noise, and cost/performance.</p>
+                <span class="tag">Insights</span> <span class="tag">Cost vs. Perf</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body">
+                <h5>Security &amp; Audit</h5>
+                <p class="text-muted small mb-2">RBAC, audit trails, secrets handling, compliance evidence for changes.</p>
+                <span class="tag">RBAC</span> <span class="tag">Audit</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light" id="usecases">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5">
+            <h2 class="section-title">Built for your reliability moments</h2>
+            <p class="text-muted">SentinelOps addresses common failure modes and high-stakes scenarios for cloud services.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tag">SaaS uptime</span>
+              <span class="tag">API reliability</span>
+              <span class="tag">Release safety</span>
+              <span class="tag">Compliance-ready audit</span>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="card border-0 shadow-sm rounded-4 h-100">
+                  <div class="card-body">
+                    <h6>Release Guardrails</h6>
+                    <p class="small text-muted mb-0">Use change risk scoring and SLO-aware deploy gates to prevent bad pushes from reaching customers.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card border-0 shadow-sm rounded-4 h-100">
+                  <div class="card-body">
+                    <h6>API Reliability</h6>
+                    <p class="small text-muted mb-0">Track golden signals for critical APIs, route alerts to owning teams, and provide runbooks for timeouts and spikes.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card border-0 shadow-sm rounded-4 h-100">
+                  <div class="card-body">
+                    <h6>Cost vs. Performance</h6>
+                    <p class="small text-muted mb-0">Compare reliability budgets to cloud spend; surface noisy services that burn error budgets and money.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card border-0 shadow-sm rounded-4 h-100">
+                  <div class="card-body">
+                    <h6>Compliance & Audit</h6>
+                    <p class="small text-muted mb-0">Maintain audit trails for alerts, incidents, and remediations; export evidence for reviews and customer trust.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="workflow">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5">
+            <h2 class="section-title">Implementation workflow</h2>
+            <p class="text-muted">Roll out observability and incident rigor without slowing delivery.</p>
+            <ul class="list-unstyled timeline">
+              <li><span class="dot"></span><strong>Discovery</strong>: map services, dependencies, KPIs, and risk areas.</li>
+              <li><span class="dot"></span><strong>Instrumentation</strong>: standardize telemetry, dashboards, alert policies.</li>
+              <li><span class="dot"></span><strong>SLO Design</strong>: define SLOs/error budgets and release guardrails.</li>
+              <li><span class="dot"></span><strong>Runbooks &amp; Automation</strong>: codify response steps and safe remediations.</li>
+              <li><span class="dot"></span><strong>Rollout</strong>: phased adoption, training, and continuous improvement loops.</li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <div class="card border-0 shadow-sm rounded-4">
+              <div class="card-body">
+                <h6 class="text-uppercase text-muted small mb-2">Reliability at a glance</h6>
+                <div class="row g-3 small text-muted">
+                  <div class="col-md-6">
+                    <div class="p-3 bg-white rounded-3 h-100 border">
+                      <strong>Release Safety</strong>
+                      <p class="mb-1">Change risk scoring and budget-aware deploy gates.</p>
+                      <p class="mb-0">Automatic rollback hooks for high-risk signals.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-3 bg-white rounded-3 h-100 border">
+                      <strong>Alert Hygiene</strong>
+                      <p class="mb-1">Deduplication, suppression windows, and golden-signal alignment.</p>
+                      <p class="mb-0">Noise reduced while preserving critical coverage.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-3 bg-white rounded-3 h-100 border">
+                      <strong>On-call Experience</strong>
+                      <p class="mb-1">Precise routing, clear runbooks, context-rich incident timelines.</p>
+                      <p class="mb-0">Improved response quality and faster resolution.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-3 bg-white rounded-3 h-100 border">
+                      <strong>Learning Culture</strong>
+                      <p class="mb-1">Post-incident reviews with action tracking.</p>
+                      <p class="mb-0">Reliability insights feed back into SLOs and guardrails.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5" id="testimonials">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5">
+          <h2 class="section-title">What teams say</h2>
+          <p class="text-muted">Platform and SRE leaders report calmer on-call and safer delivery.</p>
+        </div>
+        <div class="col-lg-7">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="card border-0 shadow-sm rounded-4 h-100">
+                <div class="card-body">
+                  <p class="mb-2">“Alert floods are gone. MTTR is down and we ship with SLO guardrails instead of fear.”</p>
+                  <p class="small text-muted mb-0">Director of SRE, B2B SaaS</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card border-0 shadow-sm rounded-4 h-100">
+                <div class="card-body">
+                  <p class="mb-2">“Runbooks plus auto-remediation shaved hours off incidents. On-call is finally humane.”</p>
+                  <p class="small text-muted mb-0">Platform Lead, fintech</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card border-0 shadow-sm rounded-4 h-100">
+                <div class="card-body">
+                  <p class="mb-2">“Change risk scoring and release gates caught bad deploys before customers felt them.”</p>
+                  <p class="small text-muted mb-0">VP Engineering, consumer app</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card border-0 shadow-sm rounded-4 h-100">
+                <div class="card-body">
+                  <p class="mb-2">“We finally have one place for SLOs, alerts, and incident timelines—less thrash, more signal.”</p>
+                  <p class="small text-muted mb-0">Staff SRE</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light" id="cta">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <h2 class="section-title">Get the full project package</h2>
+            <p class="text-muted">Download the complete report with Overview, SRS, Methodology, Architecture, Testing, Results, and Brochure content formatted to the provided guidelines.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-dark btn-lg" href="SentinelOps_Project_Report.docx" download>Download DOCX</a>
+              <a class="btn btn-outline-dark btn-lg" href="#hero">Back to top</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="brochure-card p-4 rounded-4 shadow-sm">
+              <p class="text-uppercase small text-muted mb-2">Brochure highlights</p>
+              <h5 class="mb-2">SentinelOps</h5>
+              <p class="mb-1"><strong>Why</strong>: Cut downtime, reduce alert noise, ship safely.</p>
+              <p class="mb-1"><strong>What</strong>: Observability, SLOs, change risk, incident response, automation.</p>
+              <p class="mb-1"><strong>How</strong>: Secure, cloud-ready, deployable in weeks with training and runbooks.</p>
+              <p class="mb-0 text-muted small">Includes QR to demo and contact for standee/open-house.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center text-muted small">
+    <div class="container">
+      <p class="mb-1">SentinelOps · Cloud Reliability Platform</p>
+      <p class="mb-0">Final Semester Project · Department of Computer Science · Lahore Garrison University</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
